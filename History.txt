@@ -1,0 +1,538 @@
+    1  cat user.sh && echo "-----" && cat myID.txt
+    2  echo "$USER"
+    3  bash user.sh
+    4  cat myID.txt
+    5  git init
+    6  git status
+    7  git branch
+    8  git branch -a
+    9  git branch --show-current
+   10  git add user.sh myID.txt
+   11  git status
+   12  git commit -m "Add user script and ID file"
+   13  git remove -v
+   14  git remote -v
+   15  git remote add origin https://github.com/script3t/devopsCA1cloud.git
+   16  git remote -v
+   17  gh repo view script3t/devopsCA1cloud
+   18  git ls-remote --heads origin
+   19  git push -u origin devopsweek1
+   20  gh repo view script3t/devopsCA1cloud --web
+   21  git status
+   22  gh label list --repo script3t/devopsCA1cloud
+   23  gh label create theBugs --color FFA500 --repo script3t/devopsCA1cloud
+   24  gh issue create --repo script3t/devopsCA1cloud --title "Improve project documentation" --body "Review and improve the project documentation." --label enhancement --assignee @me
+   25  gh issue create --repo script3t/devopsCA1cloud --title "Fix application bugs" --body "Investigate and resolve reported application bugs." --label theBugs --assignee @me
+   26  gh issue list --repo script3t/devopsCA1cloud
+   27  gh project create script3t --title "myDevopsCA1Proj"
+   28  gh auth refresh -s project,read:project
+   29  gh auth status
+   30  gh auth refresh -h github.com -s project,read:project
+   31  gh auth status
+   32  gh project create script3t --title "myDevopsCA1Proj"
+   33  gh project item-add 2 --owner script3t --url https://github.com/script3t/devopsCA1cloud/issues/1
+   34  gh project item-add 2 --owner script3t --url https://github.com/script3t/devopsCA1cloud/issues/2
+   35  gh project field-list 2 --owner script3t
+   36  gh project view 2 --owner script3t --web
+   37  gh issue view 1 --repo script3t/devopsCA1cloud
+   38  gh issue view 2 --repo script3t/devopsCA1cloud
+   39  cd ~/x00219533
+   40  cd
+   41  git clone https://github.com/pearse1104/x00219533.git
+   42  cd ~/x00219533
+   43  ls -al
+   44  pwd
+   45  cat ~/devopsCA1cloud-submit/user.sh
+   46  cp ~/devopsCA1cloud-submit/user.sh .
+   47  ls -l
+   48  bash user.sh
+   49  cat myID.txt
+   50  ls -l
+   51  ls -al
+   52  gh auth status
+   53  git remote -v
+   54  git status
+   55  git add myID.txt user.sh commit 
+   56  git add user.sh myID.txt
+   57  git status
+   58  git commit -m "Add user script and ID file"
+   59  git status
+   60  git push origin main
+   61  git remote set-url origin https://github.com/pearse1104/X00219533.git
+   62  git remote -v
+   63  git switch -c myCloudBranch
+   64  git branch
+   65  cat -n myID.txt
+   66  echo "Oreoluwa Salaudeen" >> myID.txt
+   67  cat -n myID.txt
+   68  git add myID.txt
+   69  git commit -m "Second Version"
+   70  git push -u origin myCloudBranch
+   71  git switch main
+   72  git merge myCloudBranch
+   73  git push origin main
+   74  pwd
+   75  history > history.txt
+   76  cat history.txt
+   77  ls -l history.txt
+   78  git add history.txt
+   79  git status
+   80  git commit -m "Add command history"
+   81  git push origin main
+   82  git branch -a
+   83  ls -l user.sh myID.txt history.txt
+   84  cat -n myID.txt
+   85  git status
+   86  cd
+   87  pwd
+   88  gh auth status
+   89  gh repo view script3t/lab9
+   90  gh repo create lab9 --public --clone
+   91  cd ~/lab9
+   92  pwd
+   93  git status
+   94  git remote -v
+   95  git log --oneline -5
+   96  git branch -M main
+   97  git branch
+   98  git status
+   99  gh label create EPIC --color 5319E7 --description "Epic issue" --repo script3t/lab9
+  100  gh label list --repo script3t/lab9
+  101  gh issue create --repo script3t/lab9 --title "do lab9" --label "EPIC"
+  102  gh issue create --repo script3t/lab9 --title "create validate-data script" --label "enhancement" --assignee @me
+  103  gh issue create --repo script3t/lab9 --title "create yaml test script" --label "enhancement" --assignee @me
+  104  gh issue list --repo script3t/lab9
+  105  nano validate-data.sh
+  106  bash validate-data.sh Alice 1234567890
+  107  cat validate-data.sh
+  108  bash validate-data.sh Oreoluwa 12345
+  109  bash validate-data.sh AlexandriaLongName 12345678901
+  110  chmod +x validate-data.sh
+  111  ./validate-data.sh Alice 1234567890
+  112  mkdir -p .github
+  113  ls -al
+  114  ls
+  115  ls -l
+  116  mkdir -p .github/workflows
+  117  ls -al
+  118  cd ~/lab9
+  119  pwd
+  120  ls -la
+  121  ls -R .github
+  122  nano .github/workflows/basictests.yml
+  123  cat .github/workflows/basictests.yml
+  124  cd ~/lab9
+  125  ls -al
+  126  git status
+  127  git add validate-data.sh .github/workflows/basictests.yml
+  128  git status
+  129  git commit -m "Add validation script and basic tests workflow"
+  130  git push -u origin main
+  131  gh run list --repo script3t/lab9
+  132  gh run view 481723 --repo script3t/lab9 --log
+  133  gh run list --repo script3t/lab9 --json databaseId,displayTitle,status,conclusion
+  134  gh run view 48172362892 --repo script3t/lab9 --log
+  135  gh issue create --repo script3t/lab9 --title "create project view" --label "enhancement" --assignee @me
+  136  gh issue create --repo script3t/lab9 --title "create test branch and update validation limit" --label "enhancement" --assignee @me
+  137  gh project create --owner script3t --title lab9
+  138  gh project list --owner script3t
+  139  gh issue list --repo script3t/lab9
+  140  gh project item-add 3 --owner script3t --url https://github.com/script3t/lab9/issues/1
+  141  gh project item-add 3 --owner script3t --url https://github.com/script3t/lab9/issues/2
+  142  gh project item-add 3 --owner script3t --url https://github.com/script3t/lab9/issues/3
+  143  gh project item-add 3 --owner script3t --url https://github.com/script3t/lab9/issues/4
+  144  gh project item-add 3 --owner script3t --url https://github.com/script3t/lab9/issues/5
+  145  git branch
+  146  git swicth -c test
+  147  git switch -c test
+  148  git branch
+  149  cat validate-data.sh
+  150  nano validate-data.sh
+  151  grep 'if \[\[' validate-data.sh
+  152  ./validate-data.sh AlexandriaLongName 1234567890
+  153  git status
+  154  git add validate-data.sh
+  155  git status
+  156  git commit -m "Increase name length to 20"
+  157  git push -u origin main test
+  158  gh run list --repo script3t/lab9 --branch test
+  159  nano .github/workflows/basictests.yml
+  160  grep -A 3 'branches:' .github/workflows/basictests.yml
+  161  git add .github/workflows/basictests.yml
+  162  git status
+  163  git commit -m "Run basic test on main and test branches"
+  164  git push origin test
+  165  gh run list --repo script3t/lab9 --branch test
+  166  gh run list --repo script3t/lab9 --branch test --json databaseId,status,conclusion
+  167  gh run view 48180411181 --repo script3t/lab9 --log
+  168  history > history.txt
+  169  nano history.txt
+  170  cat > history.txt <<'EOF'
+  171  gh auth status
+  172  gh repo view script3t/lab9
+  173  gh repo create lab9 --public --clone
+  174  cd ~/lab9
+  175  git remote -v
+  176  git branch -M main
+  177  gh label create EPIC --color 5319E7 --description "Epic issue" --repo script3t/lab9
+  178  gh issue list --repo script3t/lab9
+  179  nano validate-data.sh
+  180  bash validate-data.sh Alice 1234567890
+  181  bash validate-data.sh Oreoluwa 12345
+  182  bash validate-data.sh AlexandriaLongName 12345678901
+  183  chmod +x validate-data.sh
+  184  ./validate-data.sh Alice 1234567890
+  185  mkdir -p .github/workflows
+  186  nano .github/workflows/basictests.yml
+  187  cat .github/workflows/basictests.yml
+  188  git add validate-data.sh .github/workflows/basictests.yml
+  189  git commit -m "Add validation script and basic tests workflow"
+  190  git push -u origin main
+  191  gh run list --repo script3t/lab9
+  192  gh issue list --repo script3t/lab9
+  193  gh project create --owner script3t --title lab9
+  194  git switch -c test
+  195  nano validate-data.sh
+  196  grep 'if \[\[' validate-data.sh
+  197  ./validate-data.sh AlexandriaLongName 1234567890
+  198  git add validate-data.sh
+  199  git commit -m "Increase maximum name length to 20"
+  200  git push -u origin main test
+  201  nano .github/workflows/basictests.yml
+  202  grep -A 3 'branches:' .github/workflows/basictests.yml
+  203  git add .github/workflows/basictests.yml
+  204  git commit -m "Run basic tests on main and test branches"
+  205  git push origin test
+  206  gh run list --repo script3t/lab9 --branch test
+  207  gh run view 48180411181 --repo script3t/lab9 --log
+  208  EOF
+  209  cat history.txt
+  210  git add history.txt
+  211  history | tail -20
+  212  tail -20 ~/.bash_history
+  213  git commit -m "Add Lab 9 command history"
+  214  git push origin test
+  215  git switch main
+  216  git merge test
+  217  git push origin main
+  218  gh run list --repo script3t/lab9 --branch main
+  219  gh issue close 1 --repo script3t/lab9
+  220  gh issue close 2 --repo script3t/lab9
+  221  gh issue close 3 --repo script3t/lab9
+  222  gh issue close 4 --repo script3t/lab9
+  223  gh issue close 5 --repo script3t/lab9
+  224  gh issue list --repo script3t/lab9 --state all
+  225  gh issue list --repo script3t/lab9 --state closed
+  226  git status
+  227  docker ps -a
+  228  docker images
+  229  pwd
+  230  ls -la
+  231  ls -l ~/docker-bash
+  232  cat ~/docker-bash/dockerfile
+  233  cd ~/docker-bash
+  234  docker build -t bash .
+  235  docker run -t bash
+  236  cd ~/docker-your-bash
+  237  ls -l
+  238  cat Dockerfile
+  239  nano Dockerfile
+  240  cat Dockerfile
+  241  docker build -t ur-bash .
+  242  docker run -t ur-bash
+  243  docker images
+  244  cd ~/docker-py2test
+  245  ls -l
+  246  cat dockerfile
+  247  cat main.py
+  248  docker build -t py2test -f dockerfile .
+  249  docker run -t py2test
+  250  cd ~/docker-py3test
+  251  ls -l
+  252  cat main.py
+  253  cat dockerfile
+  254  cat Dockerfile
+  255  docker build -t py3test .
+  256  docker run -t py3test
+  257  docker images
+  258  docker ps -a
+  259  docker ps
+  260  docker run -it --name debian-lab debian bash
+  261  docker ps
+  262  docker start -ai debian-lab
+  263  docker run -it --name fedora-lab fedora bash
+  264  docker run -it --name ubuntu-lab ubuntu bash
+  265  cd
+  266  pwd
+  267  cd ~
+  268  gh repo create lab11 --public --clone
+  269  ls
+  270  ls -al
+  271  cd ~/lab11
+  272  ls
+  273  ls -al
+  274  nano index.html
+  275  cat index.html
+  276  mkdir -p .github/workflows
+  277  nano .github/workflows/cicd.yml
+  278  cd ~/lab11
+  279  ls -al
+  280  cat .github/workflows/cicd.yml
+  281  git status
+  282  cd ~/lab11
+  283  git status
+  284  git remote -v
+  285  git branch -M main
+  286  git branch
+  287  git status
+  288  git add index.html .github/workflows/cicd.yml
+  289  git status
+  290  git commit -m "cicd v1"
+  291  git push -u origin main
+  292  nano index.html
+  293  git status
+  294  git add index.html
+  295  git commit -m "cicd v2"
+  296  git push
+  297  nano index.html
+  298  git add index.html
+  299  git commit -m "cicd v3"
+  300  git push
+  301  nano .github/workflows/cicd.yml
+  302  nano .github/workflows/bash-ci.yml
+  303  cat .github/workflows/bash-ci.yml
+  304  cat .github/workflows/cicd.yml
+  305  git add .github/workflows/cicd.yml .github/workflows/bash-ci.yml
+  306  git status
+  307  git commit -m "add separate html and bash workflows"
+  308  git push 
+  309  nano hello.sh
+  310  cat hello.sh
+  311  git add hello.sh
+  312  git status
+  313  git commit -m "bash file v1"
+  314  git push
+  315  nano hello.sh
+  316  shellcheck hello.sh
+  317  sudo apt-get update
+  318  sudo apt-get install -y shellcheck
+  319  shellcheck hello.sh
+  320  bash hello.sh Oreoluwa
+  321  bash hello.sh
+  322  git status
+  323  git add hello.sh
+  324  git commit -m "fix bash script"
+  325  git push
+  326  nano index.html
+  327  git add index.html
+  328  git commit -m "update html page"
+  329  git push
+  330  nano index.html
+  331  git status
+  332  git add index.html
+  333  git commit -m "updated html page"
+  334  nano index.html
+  335  git status
+  336  git add index.html
+  337  git status
+  338  git commit -m "updated html page"
+  339  git push
+  340  nano index.html
+  341  git status
+  342  git add index.html
+  343  git status
+  344  nano index.html
+  345  git add index.html
+  346  git status
+  347  cat index.html
+  348  git status
+  349  git diff HEAD -- index.html
+  350  git log -1 --oneline
+  351  nano hello.sh
+  352  nano index.html
+  353  git status
+  354  git add hello.sh index.html
+  355  git status
+  356  git commit -m "edit both test"
+  357  git push
+  358  cat index.html
+  359  cat hello.sh
+  360  cat .github/workflows/
+  361  cat .github/workflows/bash-ci.yml
+  362  .github/workflows/cicd.yml
+  363  cat .github/workflows/cicd.yml
+  364  cd ~/lab11
+  365  ls -R .github/workflows
+  366  git status
+  367  nano index.html
+  368  gh auth status
+  369  gh repo create lab-revision --public --clone
+  370  git status
+  371  cd ~/lab-revision
+  372  ls -al
+  373  git status
+  374  gh auth status
+  375  git remote -v
+  376  nano README.md
+  377  cat README.md
+  378  ls
+  379  git add README.md
+  380  git sttaus
+  381  git status
+  382  git commit -m "Add README File"
+  383  git branch
+  384  git swicth -c capractice
+  385  git switch -c capractice
+  386  git push -u origin capractice
+  387  git branch -a
+  388  git switch devopsweek1
+  389  git merge capractice 
+  390  git switch capractice
+  391  nano feature.txt
+  392  git add feature.txt
+  393  git commit -m "new txt file"
+  394  git push
+  395  git swicth devopsweek1
+  396  git switch devopsweek1
+  397  git merge capractice
+  398  ls
+  399  git push -u origin devopsweek1
+  400  git branch -a
+  401  gh pr list
+  402  git switch -c pr-practice
+  403  nano pr-notes.txt
+  404  git add pr-notes.txt
+  405  git commit -m "Add pull request notes"
+  406  git push -u origin pr-practice
+  407  gh pr create --base devopsweek1 --head pr-practice --title "Add PR practice notes" --body "Adding notes to practise creating and merging pull requests."
+  408  gh pr list
+  409  gh pr view 1
+  410  gh pr merge 1 --merge
+  411  gh pr list
+  412  gh issue create
+  413  gh issue list
+  414  gh issue view 2
+  415  gh label create documentation --color 0075CA --description "Documentation-related tasks"
+  416  gh label create documentation --color 0075CA --description "Documentation-related tasks" --force
+  417  gh issue edit 2 --add-label documentation
+  418  gh issue view 2
+  419  git status
+  420  pwd
+  421  gh auth status
+  422  clear
+  423  git status
+  424  git clone https://github.com/pearse1104/DevOpsCA2q1.git
+  425  cd ~/DevOpsCA2q1
+  426  ls
+  427  cat cicd.yml
+  428  cat index.html
+  429  cd
+  430  gh repo create DevOpsCA2q1 --public --
+  431  ls
+  432  git status
+  433  cd DevOpsCA2q1
+  434  ls
+  435  git status
+  436  git add cicd.yml index.html
+  437  git status
+  438  git remote -v
+  439  git status
+  440  ls
+  441  gh repo list
+  442  git status
+  443  git diff
+  444  git diff --staged
+  445  git add cicd.yml index.html
+  446  gh auth status
+  447  git add .
+  448  git pull
+  449  ls -al
+  450  git remote -v
+  451  git add index.html
+  452  git status
+  453  git clone https://github.com/script3t/DevOpsCA2q1.git
+  454  git status
+  455  ls =al
+  456  git remote -v
+  457  cd
+  458  git clone https://github.com/script3t/DevOpsCA2q1.git
+  459  git status
+  460  cd DevOpsCA2q1
+  461  git remote -v
+  462  git commit -m "both html and yml file"
+  463  git add DevOpsCA2q1/index.html cicd.yml
+  464  git add index.html cicd.yml
+  465  git status
+  466  cd
+  467  git status
+  468  cd ~
+  469  git auth status
+  470  gh auth status
+  471  cd DevOpsCA2q1
+  472  ls -al
+  473  cat DevOpsCA2q1
+  474  cat index.html
+  475  nano index.html
+  476  nano cicd.yml
+  477  git status
+  478  git add cicd.yml index.html
+  479  git status
+  480  git commit -m "Add yml and index file"
+  481  git remote -v
+  482  git help
+  483  git branch
+  484  repo view
+  485  repo view pearse1104/devopsCA2q1
+  486  gh repo view pearse1104/devopsCA2q1
+  487  git diff
+  488  git diff --staged
+  489  cd
+  490  git remote add origin https://github.com/script3t/DevOpsCA2q1.git
+  491  git push -u origin main
+  492  cd DevOpsCA2q1
+  493  git push -u origin main
+  494  git remote add origin https://github.com/script3t/DevOpsCA2q1.git
+  495  git branch -M main
+  496  git branch
+  497  git push -u origin main
+  498  gh help
+  499  exit
+  500  git status
+  501  LA -AL
+  502  ls-al
+  503  pwd
+  504  git auth status
+  505  gh auth status
+  506  git remote -v
+  507  git clone https://github.com/script3t/DevOpsCA2q1
+  508  cd new repo
+  509  git clone https://github.com/script3t/DevOpsCA2q1
+  510  git remote set-url origin https://github.com/script3t/DevOpsCA2q1
+  511  git status
+  512  git remote -v
+  513  git repo view
+  514  ls -al
+  515  cd DevOpsCA2q1
+  516  ls
+  517  git add cicd.yml index.html
+  518  cat cicd.yml
+  519  cat index.html
+  520  git status
+  521  git add .
+  522  git status
+  523  ls -al
+  524  cat index.html
+  525  nano index.html
+  526  git add index.html cicd.yml
+  527  git status
+  528  git commit -m "index file"
+  529  git push -u origin main
+  530  git remote
+  531  git remote -v
+  532  git remote set-url origin https://github.com/script3t/DevOpsCA2q1
+  533  git remote -v
+  534  git status
+  535  git add index.html cicd.yml
+  536  git status
+  537  whoami > Me.txt
+  538  history > History.txt
