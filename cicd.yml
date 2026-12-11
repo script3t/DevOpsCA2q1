@@ -6,6 +6,7 @@ on:
     paths:
       - '**.htm' # Only triggers if an HTML file is added or modified
 
+
 permissions:
   contents: read
   pages: write
